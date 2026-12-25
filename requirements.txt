@@ -1,0 +1,10 @@
+discord.py
+flask
+flask-cors
+python-dotenv
+aiohttp
+aiosqlite
+requests
+Pillow
+PyYAML
+colorama
