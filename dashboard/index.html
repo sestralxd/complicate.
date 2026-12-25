@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuantomBot - All-in-One Discord Bot</title>
+  <meta name="description" content="QuantomBot: Tickets, Willkommen, Auto-Rollen und Sicherheit fuer deinen Discord-Server." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <div class="bg"></div>
+
+  <header class="nav">
+    <div class="brand">
+      <span class="mark">Q</span>
+      <span>Quantom<b>Bot</b></span>
+    </div>
+    <a class="btn btn-ghost" id="nav-login" href="#">Anmelden</a>
+  </header>
+
+  <main class="hero">
+    <span class="pill"><span class="dot" id="status-dot"></span><span id="status-text">Verbinde mit Bot ...</span></span>
+    <h1>Ein Discord-Bot fuer Moderation, Community und Ueberblick.</h1>
+    <p>Tickets, Willkommen, Auto-Moderation, Level, Umfragen, Geburtstage und Statistik. Alles in einem Dashboard verwaltet.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" id="login-btn" href="#">Mit Discord anmelden</a>
+      <a class="btn btn-ghost" id="invite-btn" href="#" target="_blank" rel="noopener">Bot einladen</a>
+    </div>
+    <div class="alert hidden" id="error"></div>
+  </main>
+
+  <section class="features">
+    <div class="feature-group">
+      <div class="fg-title">Moderation &amp; Sicherheit</div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <div><h3>Sicherheit</h3><p>Link-Sperre fuer alle ausser Owner und Founder, Anti-Spam, Anti-Mention, Anti-Raid und Account-Alter.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 9h.01M15 9h.01M9 15c.8-1 2-1.5 3-1.5s2.2.5 3 1.5"/></svg></div>
+          <div><h3>Auto-Moderation</h3><p>Wortfilter mit Tarnungs-Erkennung, Grossbuchstaben- und Spam-Filter, wahlweise mit Verwarnung oder Timeout.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4-8 4-8-4 8-4z"/><path d="M4 11l8 4 8-4M4 15l8 4 8-4"/></svg></div>
+          <div><h3>Auto-Rollen</h3><p>Neue Mitglieder und Bots erhalten automatisch die passenden Rollen, auf Wunsch verzoegert.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+          <div><h3>Verifizierung</h3><p>Button- oder Reaktions-Verifizierung, bevor neue Mitglieder den Server sehen.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-group">
+      <div class="fg-title">Support &amp; Verwaltung</div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4v-4a2 2 0 0 1 0-4z"/></svg></div>
+          <div><h3>Ticketsystem</h3><p>Panel mit Button, private Ticket-Kanaele, Support-Rollen, Uebernehmen und Transkripte im Log.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v12H7l-3 3V4z"/></svg></div>
+          <div><h3>Willkommen</h3><p>Individuelle Begruessung und Abschied mit Platzhaltern, als Embed oder Text, optional per DM.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></div>
+          <div><h3>Statistik</h3><p>Mitglieder-Verlauf, Nachrichten pro Tag, aktivste Kanaele und Aktivitaet nach Uhrzeit.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20V10M18 20V4M6 20v-6"/></svg></div>
+          <div><h3>Statistik-Kanaele</h3><p>Kanalnamen zeigen live Mitglieder, Bots oder Boosts und aktualisieren sich automatisch.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-group">
+      <div class="fg-title">Community</div>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></svg></div>
+          <div><h3>Umfragen</h3><p>Native Discord-Umfragen direkt aus dem Dashboard erstellen und versenden.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M4 11h16M9 3v4M15 3v4"/></svg></div>
+          <div><h3>Geburtstage</h3><p>Automatische Gratulation im gewuenschten Kanal, pro Mitglied einmal im Jahr.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div><h3>Erinnerungen</h3><p>Mitglieder legen eigene Erinnerungen an, der Bot meldet sich per DM.</p></div>
+        </div>
+        <div class="feature">
+          <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4 8.6 8.6 0 0 1-4-1L3 20l1.1-5.4a8.4 8.4 0 0 1-1-4A8.4 8.4 0 0 1 11.6 2a8.5 8.5 0 0 1 9.4 9.5z"/></svg></div>
+          <div><h3>Auto-Antworten</h3><p>Reagiert auf festgelegte Stichwoerter mit einer passenden Antwort im Kanal.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">QuantomBot</footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
